@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+venv/
+.venv/
+*.log
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*verify-token*
+.vscode/
+.idea/
+.DS_Store
