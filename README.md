@@ -37,21 +37,24 @@ misconfigurations, and optimization opportunities.
 | Kubernetes YAML | Configuration analysis |
 | HTML and CSS | User interface |
 
+
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[User] --> B[CloudGuard AI Web Interface]
-    B --> C[Flask Application]
-    C --> D[Vertex AI - Gemini Model]
-    D --> E[Configuration Analysis]
-    E --> F[Health Score]
-    E --> G[Security Findings]
-    E --> H[Optimized Configuration]
-    F --> B
-    G --> B
-    H --> B
+    A[User / Web Browser] --> B[Google Cloud Run]
+    B --> C[Docker Container]
+    C --> D[Python Flask Application]
+    D --> E[Vertex AI - Gemini Model]
+    E --> F[AI Configuration Analysis]
+    F --> G[Health Score]
+    F --> H[Security Findings]
+    F --> I[Optimized Configuration]
+    G --> J[Web Interface]
+    H --> J
+    I --> J
 ```
+
 
 The containerized Flask application is hosted
 on Google Cloud Run.
@@ -102,6 +105,16 @@ cloudguard-ai/
 The application was deployed using Google Cloud Run,
 with Google Cloud Build and Artifact Registry
 supporting the container build and deployment process.
+
+## Project Screenshots
+
+### CloudGuard AI Dashboard
+
+![CloudGuard AI Dashboard](dashboard.png)
+
+## Project Demo
+
+[Watch CloudGuard AI Demo](https://drive.google.com/file/d/1cla1vJt3tHhx-T2nY_sScFt-el3eu7bW/view?usp=sharing)
 
 ## Learning Outcomes
 
